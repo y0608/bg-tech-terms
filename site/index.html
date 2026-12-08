@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Технически термини на български</title>
+  <meta name="description" content="Как се казват техническите термини на български в дипломни работи, статии и курсови проекти, с източници.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <h1>Технически термини <span>на български</span></h1>
+    <p class="lead">
+      Термините, които <em>реално</em> се използват в дипломни работи, статии и учебници, с източници.
+    </p>
+  </header>
+
+  <main class="wrap">
+    <div class="search">
+      <label for="q" class="sr-only">Търсене</label>
+      <input id="q" type="search" placeholder="Търсете на английски или български: router, криптиране…"
+             autocomplete="off" spellcheck="false" autofocus>
+      <div id="fields" class="fields" role="group" aria-label="Област"></div>
+    </div>
+
+    <p id="count" class="count" aria-live="polite"></p>
+    <ul id="results" class="results"></ul>
+
+    <section id="empty" class="empty" hidden>
+      <p>Няма такъв термин все още.</p>
+      <a id="suggest" class="button" href="#" target="_blank" rel="noopener">Предложете го в GitHub →</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      Отворен проект: всеки може да добави или поправи термин.
+      <a href="https://github.com/Y0608/bg-tech-terms#readme" target="_blank" rel="noopener">Код, данни и как да допринесете в GitHub</a>
+    </p>  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

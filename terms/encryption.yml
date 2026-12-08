@@ -1,0 +1,13 @@
+en: encryption
+bg: криптиране
+alternatives:
+- шифроване
+field: Сигурност
+notes: Статията в Уикипедия е „Шифроване“, но „криптиране“ се среща в повече статии.
+sources:
+- title: 'Уикипедия (бг): 94 статии съдържат „криптиране“ (декември 2026)'
+  url: https://bg.wikipedia.org/w/index.php?search=%22%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%B8%D1%80%D0%B0%D0%BD%D0%B5%22&fulltext=1&ns0=1
+- title: 'Уикипедия (бг): 27 статии съдържат „шифроване“ (декември 2026)'
+  url: https://bg.wikipedia.org/w/index.php?search=%22%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B5%22&fulltext=1&ns0=1
+- title: 'Уикипедия (бг): статия „Шифроване“'
+  url: https://bg.wikipedia.org/wiki/%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B5
